@@ -1,0 +1,8 @@
+*.class
+# Ortam Dosyaları
+.idea/
+.vscode/
+*.iml
+*.log
+out/
+build/
